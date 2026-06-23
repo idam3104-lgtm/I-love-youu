@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>ฉันชอบเธอนะ ♥</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400;1,600&family=Lato:wght@300;400&family=Sarabun:wght@300;400;600&display=swap" rel="stylesheet"/>
+</head>
+<body>
+
+  <!-- Stars background -->
+  <div class="stars" id="stars"></div>
+
+  <!-- Falling petals -->
+  <div class="petals-container" id="petals"></div>
+
+  <main class="wrapper">
+
+    <!-- Section 1: Opening -->
+    <section class="section-open reveal">
+      <p class="eyebrow">สวัสดี 👋</p>
+      <h1 class="headline">
+        อยากบอกเธอ<br/>
+        <em>ว่าฉันชอบเธอ</em>
+      </h1>
+      <div class="scroll-hint">
+        <span>เลื่อนดูต่อ</span>
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+          <path d="M12 5v14M5 12l7 7 7-7"/>
+        </svg>
+      </div>
+    </section>
+
+    <!-- Section 2: Reasons (เบาๆ น่ารักๆ) -->
+    <section class="section-moments">
+      <div class="moment-item reveal">
+        <div class="moment-number">✦</div>
+        <div class="moment-text">
+          <h2>เธอทำให้วันธรรมดาดูดีขึ้น</h2>
+          <p>แค่เห็นชื่อเธอขึ้นมาก็ยิ้มได้แล้ว ไม่รู้จะอธิบายยังไงเหมือนกัน</p>
+        </div>
+      </div>
+
+      <div class="moment-item reveal">
+        <div class="moment-number">✦</div>
+        <div class="moment-text">
+          <h2>อยู่ด้วยกันแล้วสบายใจ</h2>
+          <p>ไม่ต้องทำอะไรพิเศษก็ได้ แค่มีเธออยู่ใกล้ๆ ก็รู้สึกดีแล้ว</p>
+        </div>
+      </div>
+
+      <div class="moment-item reveal">
+        <div class="moment-number">✦</div>
+        <div class="moment-text">
+          <h2>เธอเป็นตัวเองได้เสมอ</h2>
+          <p>และนั่นแหละคือสิ่งที่ฉันชอบในตัวเธอมากที่สุด</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 3: บอกรักตรงๆ -->
+    <section class="section-heart reveal">
+      <div class="heart-wrap">
+        <div class="heart-icon">♥</div>
+        <p class="heart-label">พูดตรงๆ เลยนะ</p>
+      </div>
+      <h2 class="confession-text">
+        ฉัน<em>&thinsp;ชอบเธอ</em>
+      </h2>
+      <p class="confession-sub">
+        ชอบแบบที่อยากใช้เวลาด้วยกันมากขึ้น อยากรู้จักเธอให้มากกว่านี้ <em>และอยากให้เธอรู้ว่าเธอพิเศษมากสำหรับฉัน</em>
+      </p>
+    </section>
+
+    <!-- Section 4: ถาม -->
+    <section class="section-ask reveal">
+      <p class="ask-pre">แล้วเธอล่ะ...</p>
+      <h2 class="ask-question">อยากลองคบกันดูไหม? 🌸</h2>
+
+      <div class="buttons">
+        <button class="btn-yes" onclick="handleYes()">ลองดูสิ ♥</button>
+        <button class="btn-no" id="btnNo" onmouseover="escapeBtn(this)" ontouchstart="escapeBtn(this)">ขอคิดก่อน</button>
+      </div>
+
+      <p class="btn-hint">* กดปุ่มซ้ายเลย อย่ากดขวา 😄</p>
+    </section>
+
+    <!-- Section 5: Response -->
+    <section class="section-response" id="responseSection">
+      <div class="response-inner" id="responseInner"></div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="site-footer reveal">
+      <div class="footer-heart">♥</div>
+      <p>จากคนที่ชอบเธอ</p>
+    </footer>
+
+  </main>
+
+  <script src="main.js" defer></script>
+</body>
+</html>
